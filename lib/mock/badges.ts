@@ -1,0 +1,86 @@
+import type { Badge } from "./types"
+
+export function createBadges(): Badge[] {
+  return [
+    {
+      id: "first-post",
+      name: "Primeiro post",
+      description: "Publicou sua primeira discussão na comunidade.",
+      hint: "Crie um post em qualquer assunto.",
+      icon: "MessageSquarePlus",
+      tone: "violet",
+    },
+    {
+      id: "streak-7",
+      name: "7 dias de streak",
+      description: "Estudou 7 dias seguidos sem quebrar a sequência.",
+      hint: "Acesse a plataforma e estude por 7 dias consecutivos.",
+      icon: "Flame",
+      tone: "amber",
+    },
+    {
+      id: "streak-30",
+      name: "Maratonista",
+      description: "30 dias de streak. Disciplina de dev sênior!",
+      hint: "Mantenha um streak de 30 dias.",
+      icon: "Zap",
+      tone: "amber",
+    },
+    {
+      id: "helper-10",
+      name: "Ajudou 10 colegas",
+      description: "Teve 10 respostas marcadas como úteis pela comunidade.",
+      hint: "Responda dúvidas e tenha 10 respostas úteis.",
+      icon: "HeartHandshake",
+      tone: "pink",
+    },
+    {
+      id: "first-challenge",
+      name: "Desafiante",
+      description: "Concluiu seu primeiro desafio semanal.",
+      hint: "Envie a solução de um desafio.",
+      icon: "Swords",
+      tone: "lime",
+    },
+    {
+      id: "challenges-5",
+      name: "Caçador de desafios",
+      description: "Concluiu 5 desafios de código.",
+      hint: "Conclua 5 desafios.",
+      icon: "Trophy",
+      tone: "lime",
+    },
+    {
+      id: "explorer",
+      name: "Explorador",
+      description: "Participa de 3 ou mais assuntos.",
+      hint: "Entre em pelo menos 3 assuntos.",
+      icon: "Compass",
+      tone: "sky",
+    },
+    {
+      id: "top-10-month",
+      name: "Top 10 do mês",
+      description: "Ficou entre os 10 primeiros do ranking mensal.",
+      hint: "Ganhe XP para entrar no top 10 mensal.",
+      icon: "Crown",
+      tone: "amber",
+    },
+    {
+      id: "night-owl",
+      name: "Coruja",
+      description: "Publicou algo depois da meia-noite. Quem nunca?",
+      hint: "Poste ou responda entre 0h e 5h.",
+      icon: "Moon",
+      tone: "sky",
+    },
+    {
+      id: "mentor",
+      name: "Mentor(a)",
+      description: "Conduziu uma mentoria ou live para a comunidade.",
+      hint: "Concedido pela equipe Hora de Codar.",
+      icon: "GraduationCap",
+      tone: "violet",
+    },
+  ]
+}
